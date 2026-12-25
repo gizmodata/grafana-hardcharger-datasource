@@ -54,10 +54,10 @@ github.com/fsnotify/fsnotify v1.4.7 h1:IXs+QLmnXW2CcXuY+8Mzv/fWEsPGWxqefPtCP5CnV
 github.com/fsnotify/fsnotify v1.4.7/go.mod h1:jwhsz4b93w/PPRr/qN1Yymfu8t87LnFCMoQvtojpjFo=
 github.com/getkin/kin-openapi v0.153.0 h1:Qo4qWW+Pj8o90LUTE6MDyG5TJAtWnfvrcWOBcWg7eBw=
 github.com/getkin/kin-openapi v0.153.0/go.mod h1:mEZ6Ip3gyqPDokUsJsttZhv3r46/NeH3tGwrFUMcoSE=
-github.com/gizmodata/chargewire-adbc/go/v2 v2.5.0 h1:WORbfzxqM+bbnqMqRo3CNIqtFvEmUcQvgLtjkVYfBhU=
-github.com/gizmodata/chargewire-adbc/go/v2 v2.5.0/go.mod h1:8ORltB2n5t1dk9WXdO707QPG3DoNWoMS8EjgL7YwQLg=
-github.com/gizmodata/hardcharger-adbc/go/v2 v2.7.0 h1:9IcoqZkROWbgR48XBW7D4tman1/7DxBiahQ4CQhymeU=
-github.com/gizmodata/hardcharger-adbc/go/v2 v2.7.0/go.mod h1:6yzman1ehRC27gqcjWX5kNOKTMkCm/28nt3mfRuiT80=
+github.com/gizmodata/chargewire-adbc/go/v2 v2.5.3 h1:vuE1C8Yg1kPxEepgF7eqf7Mva47ZOm63skWFbfqivOo=
+github.com/gizmodata/chargewire-adbc/go/v2 v2.5.3/go.mod h1:8ORltB2n5t1dk9WXdO707QPG3DoNWoMS8EjgL7YwQLg=
+github.com/gizmodata/hardcharger-adbc/go/v2 v2.7.3 h1:4VP+MQqSylFhJYKEVe6EYhPlOfoPc+/ozIqQ2A+UFJw=
+github.com/gizmodata/hardcharger-adbc/go/v2 v2.7.3/go.mod h1:guSH9fWX0b2jbhJTxG2jtQVeNhHs0uvXE/VrQ5p/Oh8=
 github.com/go-logr/logr v1.2.2/go.mod h1:jdQByPbusPIv2/zmleS9BjJVeZ6kBagPoEUsqbVz/1A=
 github.com/go-logr/logr v1.4.4 h1:tG4xh9yMsRCAiodLVTxyrkzSZ9+o0L1Kg/+cPVcbP/8=
 github.com/go-logr/logr v1.4.4/go.mod h1:9T104GzyrTigFIr8wt5mBrctHMim0Nb2HLGrmQ40KvY=
