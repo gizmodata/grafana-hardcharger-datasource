@@ -88,5 +88,8 @@
     "url": "git+https://github.com/gizmodata/grafana-hardcharger-datasource.git"
   },
   "homepage": "https://github.com/gizmodata/grafana-hardcharger-datasource",
-  "private": true
+  "private": true,
+  "overrides": {
+    "parse5": "^8.1.1"
+  }
 }
