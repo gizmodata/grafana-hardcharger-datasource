@@ -6,6 +6,20 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-24
+
+### Fixed
+
+- **A statement could run twice** when its answer was lost and the server had restarted before the
+  driver sent it again. That matters for a panel whose SQL writes (`INSERT`, `CALL`): it now shows an
+  error that says the statement may have run. The fix is the Hardcharger ADBC driver's:
+  `hardcharger-adbc/go/v2` 2.7.3 (from 2.7.0) on chargewire-adbc 2.5.3 (from 2.5.0).
+
+### Changed
+
+- The build tools' `cross-spawn`, `parse5` and `websocket-driver` are at versions without the advisories
+  published since 1.1.0. None of them is part of the plugin.
+
 ## [1.1.0] - 2026-11-20
 
 ### Changed
